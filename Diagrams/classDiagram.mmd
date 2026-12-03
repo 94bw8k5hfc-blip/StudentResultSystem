@@ -1,0 +1,27 @@
+classDiagram
+
+class Student {
+    int id
+    String name
+    Result result
+    Student(int id, String name, Result result)
+    displayStudent()
+}
+
+class Result {
+    int programming
+    int mathematics
+    int English
+    Result(int programming, int mathematics, int English)
+    calculateAverage() double
+    calculateGrade() String
+    displayResult()
+}
+
+class Main {
+    main(String[] args) void
+}
+
+Student "1" --> "1" Result : has a
+Main ..> Student : searches
+Main ..> Result : uses through Student
